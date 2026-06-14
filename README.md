@@ -84,4 +84,4 @@ you got the correct guess
 
 ## Author
 
-Vishnu KV
+Vishnu K V
